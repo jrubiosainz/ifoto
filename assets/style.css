@@ -1,0 +1,79 @@
+:root {
+  --bg: #000;
+  --card: #141414;
+  --line: #262626;
+  --text: #f2f2f2;
+  --muted: #a3a3a3;
+  --accent: #ffb42e;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 22px 64px;
+}
+
+header.site {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+header.site a.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+header.site img { width: 40px; height: 40px; border-radius: 10px; }
+
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; }
+nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  h1 { font-size: 27px; }
+  .hero h1 { font-size: 34px; }
+  nav { gap: 2px 12px; }
+  nav a { font-size: 14px; }
+}
+
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 10px 40px rgba(255, 180, 46, .18); }
+.hero h1 { font-size: 40px; margin: 18px 0 4px; letter-spacing: -0.02em; }
+.hero p.tagline { color: var(--muted); font-size: 19px; margin: 0 auto; max-width: 560px; }
+
+h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.01em; }
+h2 { font-size: 21px; margin-top: 36px; color: var(--accent); }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p, li { color: #d9d9d9; }
+a { color: var(--accent); }
+.updated { color: var(--muted); font-size: 14px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 32px 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+.card h3 { margin-top: 0; color: var(--text); }
+.card p { margin: 0; font-size: 15px; color: var(--muted); }
+
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; }
+
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
